@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Responsive Grid Layout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            background-image: url("MulletModi.jpg");
+            background-size: cover;
+            padding: 20px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            border: 2px solid black;
+            background-color: orangered;
+        }
+
+        /* GRID LAYOUT */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* Desktop */
+            gap: 15px;
+        }
+
+        .grid-item {
+                background: purple;
+                background-image: url("Modi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 100px;
+                width: 300px;
+                border-radius: 10px;
+                border: 2px solid black;
+            
+        }
+
+         .grid-item2 {
+                background: purple;
+                background-image: url("BraidedModi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 100px;
+                width: 300px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item3 {
+                background: purple;
+                background-image: url("BowlModi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 100px;
+                width: 300px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item4 {
+                background: purple;
+                background-image: url("WolfModi.jpg");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 100px;
+                width: 300px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item5 {
+                background: purple;
+                background-image: url("BunModi.jpg");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 100px;
+                width: 300px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item6 {
+                background: purple;
+                background-image: url("OshoModi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 100px;
+                width: 300px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+        /* TABLET VIEW */
+        @media (max-width: 900px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* MOBILE VIEW */
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+                
+            }
+
+            .grid-item {
+                background: purple;
+                background-image: url("Modi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 150px;
+                width: 250px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item2 {
+                background: purple;
+                background-image: url("BraidedModi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 150px;
+                width: 250px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item3 {
+                background: purple;
+                background-image: url("BowlModi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 150px;
+                width: 250px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item4 {
+                background: purple;
+                background-image: url("WolfModi.jpg");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 150px;
+                width: 250px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item5 {
+                background: purple;
+                background-image: url("BunModi.jpg");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 150px;
+                width: 250px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+
+             .grid-item6 {
+                background: purple;
+                background-image: url("OshoModi.jfif");
+                background-position:0cap;
+                background-size:contain;
+                font-size: 16px;
+                padding: 20px;
+                height: 150px;
+                width: 250px;
+                border-radius: 10px;
+                border: 2px solid black;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Responsive Grid Layout</h2>
+
+    <div class="grid-container">
+        <div class="grid-item"></div>
+        <div class="grid-item2"></div>
+        <div class="grid-item3"></div>
+        <div class="grid-item4"></div>
+        <div class="grid-item5"></div>
+        <div class="grid-item6"></div>
+    </div>
+
+    <script>
+        console.log("Responsive Grid Layout with Media Queries Loaded");
+    </script>
+
+</body>
+</html>
